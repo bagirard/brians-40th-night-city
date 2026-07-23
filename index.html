@@ -430,7 +430,6 @@
     position:absolute;
     left:7px;
     right:7px;
-    transform:translateY(60px);
     border:1px solid;
     padding:3px 6px;
     font-size:10.5px;
@@ -449,7 +448,6 @@
   .event.activity{ border-color:var(--activity); box-shadow: inset 0 0 0 1px rgba(245,49,197,0.2); }
   .event.prep{ border-color:var(--prep); box-shadow: inset 0 0 0 1px rgba(198,255,59,0.2); }
   .event.downtime{ border-color:var(--downtime); box-shadow: inset 0 0 0 1px rgba(154,124,255,0.2); }
-  .event.start7{ transform:none; }
 
   .map-grid{ display:grid; grid-template-columns:1.1fr 1fr; gap:16px; }
   .map-card,.route-list{ background:var(--panel); border:1px solid var(--line); padding:16px; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); }
@@ -532,13 +530,6 @@
   details{ background:var(--panel); border:1px solid var(--line); padding:10px 12px; clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px)); }
   summary{ cursor:pointer; font-family:'Chakra Petch',sans-serif; text-transform:uppercase; letter-spacing:.8px; }
   details p{ margin-top:8px; color:var(--grey); line-height:1.5; }
-
-  .ghost-signal{ max-width:1080px; margin:16px auto 0; padding:0 20px; }
-  .ghost-signal details{ background:rgba(14,17,25,0.68); border-color:rgba(45,226,230,0.12); }
-  .ghost-signal summary{ color:var(--grey); font-size:11px; letter-spacing:1.6px; }
-  .ghost-signal-panel{ display:grid; grid-template-columns:120px 1fr; gap:12px; align-items:center; margin-top:10px; }
-  .ghost-signal-panel img{ width:120px; height:auto; border:1px solid rgba(45,226,230,0.16); opacity:0.42; filter:grayscale(0.35) contrast(1.12) brightness(1.28) saturate(0.9); }
-  .ghost-signal-panel p{ color:var(--grey); font-size:12px; line-height:1.45; }
 
   @media (max-width:1150px){ .days{ grid-template-columns: repeat(3, 1fr); } }
   @media (max-width:900px){ .map-grid{ grid-template-columns:1fr; } }
@@ -636,8 +627,8 @@
         <div class="ops-row"><div class="ops-k">Overnight</div><div class="ops-v">Coast Osoyoos Beach Hotel // Night 2 of 3</div></div>
       </div>
       <div class="timeline">
-        <div class="stop"><span class="time">Morning</span><h4>Sonora Dunes 9 holes</h4><p>First swings of the day and mountain views.</p><div><span class="price">$284 CAD</span></div></div>
-        <div class="stop"><span class="time">Midday</span><h4>Area 27 Kartplex</h4><p>Suit up, send it, and settle the lap-time hierarchy.</p><div><span class="price">$280-360 CAD</span></div></div>
+        <div class="stop"><span class="time">8:30 AM</span><h4>Sonora Dunes 9 holes</h4><p>Confirmed tee time for 4 players.</p><div><span class="price">$241.50 CAD total</span></div></div>
+        <div class="stop"><span class="time">12:00 PM</span><h4>Area 27 Kartplex</h4><p>Confirmed karting slot; arrive 30 min early and complete waivers ahead of time.</p><div><span class="price">$324.00 CAD + $19/driver pit pass</span></div></div>
         <div class="stop"><span class="time">3:00-6:30 PM</span><h4>District Wine Village</h4><p>Three must-do pours plus one bonus stop.</p><div><span class="price">$240-400 CAD</span></div></div>
         <div class="stop"><span class="time">Evening</span><h4>Hotel reset</h4><p>Pool, hot tub, and recharge for Saturday.</p></div>
       </div>
@@ -651,7 +642,8 @@
         <div class="ops-row"><div class="ops-k">Overnight</div><div class="ops-v">Coast Osoyoos Beach Hotel // Night 3 of 3</div></div>
       </div>
       <div class="timeline">
-        <div class="stop"><span class="time">9:30 AM</span><h4>Private wine tour pickup</h4><p>Door-to-door from hotel, no driving needed.</p><div><span class="price">$710-735 CAD</span></div></div>
+        <div class="stop"><span class="time">Pickup time TBD</span><h4>Private wine tour pickup</h4><p>Guide will text exact pickup time the night before.</p></div>
+        <div class="stop"><span class="time">10:30 AM-4:30 PM</span><h4>Holy Sip Full Day Lunch Tour</h4><p>Confirmed booking window for Sip Happens tour (4 people).</p><div><span class="price">$816.27 CAD total</span></div></div>
         <div class="stop"><span class="time">Evening</span><h4>Hotel downtime + casual dinner</h4><p>Low-friction finish near base.</p></div>
       </div>
       <div class="day-total"><span class="lbl">Day Cost</span><span class="amt">$1,400.07-1,425.07 CAD</span></div>
@@ -666,8 +658,8 @@
       <div class="timeline">
         <div class="stop"><span class="time">10:00 AM</span><h4>Checkout and Penticton transfer</h4><p>Morning routine remains 8:30-10:00, then depart.</p></div>
         <div class="stop"><span class="time">Midday</span><h4>Penticton channel float</h4><p>Float block + hydration/snack planning.</p><div><span class="price">$40-100 CAD</span></div></div>
-        <div class="stop"><span class="time">Late PM</span><h4>Kelowna check-in + reset</h4><p>Hotel settle + prep before evening program.</p><div><span class="price">$180-250 CAD</span></div></div>
-        <div class="stop"><span class="time">Evening</span><h4>Kasai Teppanyaki</h4><p>Dinner block first.</p><div><span class="price">$240-350 CAD</span></div></div>
+        <div class="stop"><span class="time">Late Afternoon</span><h4>Kelowna check-in + reset</h4><p>Oasis Inn check-in from 4:00 PM, then prep before evening program.</p><div><span class="price">$239.08 CAD</span></div></div>
+        <div class="stop"><span class="time">7:00 PM</span><h4>Kasai Teppanyaki (booked)</h4><p>Confirmed reservation for 4 at 7:00 PM.</p><div><span class="price">$240-350 CAD</span></div></div>
         <div class="stop"><span class="time">Later Evening</span><h4>Transit + HQ49</h4><p>Add transfer buffer before karaoke room start.</p><div><span class="price">$120-240 CAD</span></div></div>
       </div>
       <div class="day-total"><span class="lbl">Day Cost</span><span class="amt">$580-940 CAD</span></div>
@@ -754,10 +746,10 @@
     <div class="log-day">
       <div class="log-day-head"><h3>Sat Aug 8 - Sector 02</h3><span>Black Sage</span></div>
       <table class="log-table">
-        <tr><td class="t">8:00-9:30</td><td class="d"><strong>Morning routine</strong><span>Standard startup</span></td></tr>
-        <tr><td class="t">9:30</td><td class="d"><strong>Wine tour pickup</strong><span>Door-to-door from Coast Osoyoos Beach Hotel</span></td></tr>
-        <tr><td class="t">9:30-5:00</td><td class="d"><strong>Full-day tour</strong><span>Black Hills, Phantom Creek, Le Vieux Pin and lunch</span></td></tr>
-        <tr><td class="t">5:00+</td><td class="d"><strong>Dropped back + downtime</strong><span>Easy dinner near base</span></td></tr>
+        <tr><td class="t">8:00-10:00</td><td class="d"><strong>Morning routine</strong><span>Standard startup before tour window</span></td></tr>
+        <tr><td class="t">Pickup TBD</td><td class="d"><strong>Wine tour pickup</strong><span>Guide texts exact pickup time the night before</span></td></tr>
+        <tr><td class="t">10:30-4:30</td><td class="d"><strong>Holy Sip full-day tour</strong><span>Confirmed Sip Happens booking window with lunch</span></td></tr>
+        <tr><td class="t">4:30+</td><td class="d"><strong>Dropped back + downtime</strong><span>Easy dinner near base</span></td></tr>
       </table>
     </div>
 
@@ -770,9 +762,9 @@
         <tr><td class="t">11:30-2:30</td><td class="d"><strong>Channel float</strong><span>Carry snacks/water for long no-meal gap</span></td></tr>
         <tr><td class="t">2:30-3:15</td><td class="d"><strong>Dry off + late lunch</strong><span>Quick refuel before Kelowna leg</span></td></tr>
         <tr><td class="t">3:15-4:15</td><td class="d"><strong>Drive to Kelowna + check-in</strong><span>Hotel reset before evening plan</span></td></tr>
-        <tr><td class="t">6:30-8:00</td><td class="d"><strong>Kasai Teppanyaki</strong><span>Book in advance for weekend table</span></td></tr>
-        <tr><td class="t">8:00-8:25</td><td class="d"><strong>Transit to HQ49</strong><span>Drive/park/check-in buffer between venues</span></td></tr>
-        <tr><td class="t">8:30+</td><td class="d"><strong>HQ49 private karaoke</strong><span>Reserve room directly</span></td></tr>
+        <tr><td class="t">7:00-8:25</td><td class="d"><strong>Kasai Teppanyaki</strong><span>Confirmed booking for 4 at 7:00 PM</span></td></tr>
+        <tr><td class="t">8:25-8:45</td><td class="d"><strong>Transit to HQ49</strong><span>Drive/park/check-in buffer between venues</span></td></tr>
+        <tr><td class="t">8:45+</td><td class="d"><strong>HQ49 private karaoke</strong><span>Reserve room directly</span></td></tr>
       </table>
     </div>
 
@@ -811,55 +803,56 @@
         <div class="time-col" id="timeCol"></div>
 
         <div class="day-col">
-          <div class="event travel" style="top:420px;height:165px;"><b>Drive Hope -> Osoyoos</b><small>3:00-5:45</small></div>
-          <div class="event prep" style="top:590px;height:30px;"><b>Hotel check-in</b><small>5:50-6:20</small></div>
-          <div class="event travel" style="top:620px;height:15px;"><b>To launch</b><small>6:20-6:35</small></div>
-          <div class="event prep" style="top:635px;height:25px;"><b>Launch prep</b><small>6:35-7:00</small></div>
-          <div class="event activity" style="top:660px;height:60px;"><b>Warm-up rip</b><small>7:00-8:00</small></div>
-          <div class="event prep" style="top:720px;height:25px;"><b>Retrieve/reload</b><small>8:00-8:25</small></div>
-          <div class="event downtime" style="top:750px;height:40px;"><b>Dinner + settle</b><small>8:30 onward</small></div>
+          <div class="event travel" style="top:480px;height:165px;"><b>Drive Hope -> Osoyoos</b><small>3:00-5:45</small></div>
+          <div class="event prep" style="top:650px;height:30px;"><b>Hotel check-in</b><small>5:50-6:20</small></div>
+          <div class="event travel" style="top:680px;height:15px;"><b>To launch</b><small>6:20-6:35</small></div>
+          <div class="event prep" style="top:695px;height:25px;"><b>Launch prep</b><small>6:35-7:00</small></div>
+          <div class="event activity" style="top:720px;height:60px;"><b>Warm-up rip</b><small>7:00-8:00</small></div>
+          <div class="event prep" style="top:780px;height:25px;"><b>Retrieve/reload</b><small>8:00-8:25</small></div>
+          <div class="event downtime" style="top:810px;height:40px;"><b>Dinner + settle</b><small>8:30 onward</small></div>
         </div>
 
         <div class="day-col">
-          <div class="event prep start7" style="top:0px;height:60px;"><b>Wake-up + one-hour startup</b><small>7:00-8:00</small></div>
-          <div class="event travel" style="top:0px;height:20px;"><b>Drive to golf</b><small>8:00-8:20</small></div>
-          <div class="event activity" style="top:30px;height:135px;"><b>Sonora Dunes</b><small>8:30-10:45</small></div>
-          <div class="event prep" style="top:165px;height:35px;"><b>Reset + transit</b><small>10:45-11:20</small></div>
-          <div class="event prep" style="top:220px;height:20px;"><b>Kart check-in</b><small>11:40</small></div>
-          <div class="event activity" style="top:240px;height:105px;"><b>Karting session</b><small>12:00-1:45</small></div>
-          <div class="event activity" style="top:345px;height:40px;"><b>Quick lunch</b><small>1:45-2:25</small></div>
-          <div class="event travel" style="top:385px;height:25px;"><b>Drive to District</b><small>2:25-2:50</small></div>
-          <div class="event activity" style="top:420px;height:210px;"><b>District Wine Village</b><small>3:00-6:30</small></div>
-          <div class="event travel" style="top:630px;height:25px;"><b>Return to Osoyoos</b><small>6:30-6:55</small></div>
-          <div class="event downtime" style="top:660px;height:60px;"><b>Hotel downtime</b><small>7:00 onward</small></div>
+          <div class="event prep" style="top:0px;height:60px;"><b>Wake-up + one-hour startup</b><small>7:00-8:00</small></div>
+          <div class="event travel" style="top:60px;height:20px;"><b>Drive to golf</b><small>8:00-8:20</small></div>
+          <div class="event activity" style="top:90px;height:135px;"><b>Sonora Dunes</b><small>8:30-10:45</small></div>
+          <div class="event prep" style="top:225px;height:35px;"><b>Reset + transit</b><small>10:45-11:20</small></div>
+          <div class="event prep" style="top:280px;height:20px;"><b>Kart check-in</b><small>11:40</small></div>
+          <div class="event activity" style="top:300px;height:105px;"><b>Karting session</b><small>12:00-1:45</small></div>
+          <div class="event activity" style="top:405px;height:40px;"><b>Quick lunch</b><small>1:45-2:25</small></div>
+          <div class="event travel" style="top:445px;height:25px;"><b>Drive to District</b><small>2:25-2:50</small></div>
+          <div class="event activity" style="top:480px;height:210px;"><b>District Wine Village</b><small>3:00-6:30</small></div>
+          <div class="event travel" style="top:690px;height:25px;"><b>Return to Osoyoos</b><small>6:30-6:55</small></div>
+          <div class="event downtime" style="top:720px;height:60px;"><b>Hotel downtime</b><small>7:00 onward</small></div>
         </div>
 
         <div class="day-col">
-          <div class="event prep" style="top:0px;height:90px;"><b>Morning routine</b><small>8:00-9:30</small></div>
-          <div class="event activity" style="top:90px;height:450px;"><b>Wine tour</b><small>9:30-5:00</small></div>
-          <div class="event downtime" style="top:540px;height:75px;"><b>Drop + downtime</b><small>5:00 onward</small></div>
+          <div class="event prep" style="top:60px;height:120px;"><b>Morning routine</b><small>8:00-10:00</small></div>
+          <div class="event prep" style="top:180px;height:30px;"><b>Pickup window</b><small>TBD (night-before text)</small></div>
+          <div class="event activity" style="top:210px;height:360px;"><b>Wine tour</b><small>10:30-4:30</small></div>
+          <div class="event downtime" style="top:570px;height:75px;"><b>Drop + downtime</b><small>4:30 onward</small></div>
         </div>
 
         <div class="day-col">
-          <div class="event prep" style="top:30px;height:90px;"><b>Morning routine</b><small>8:30-10:00</small></div>
-          <div class="event travel" style="top:120px;height:50px;"><b>Checkout + drive</b><small>10:00-10:50</small></div>
-          <div class="event prep" style="top:170px;height:40px;"><b>Float staging</b><small>10:50-11:30</small></div>
-          <div class="event activity" style="top:210px;height:180px;"><b>Channel float</b><small>11:30-2:30</small></div>
-          <div class="event activity" style="top:390px;height:45px;"><b>Dry off + late lunch</b><small>2:30-3:15</small></div>
-          <div class="event travel" style="top:435px;height:60px;"><b>Drive + check-in</b><small>3:15-4:15</small></div>
-          <div class="event activity" style="top:630px;height:90px;"><b>Kasai dinner</b><small>6:30-8:00</small></div>
-          <div class="event travel" style="top:720px;height:25px;"><b>Transit to HQ49</b><small>8:00-8:25</small></div>
-          <div class="event activity" style="top:750px;height:70px;"><b>HQ49 karaoke</b><small>8:30 onward</small></div>
+          <div class="event prep" style="top:90px;height:90px;"><b>Morning routine</b><small>8:30-10:00</small></div>
+          <div class="event travel" style="top:180px;height:50px;"><b>Checkout + drive</b><small>10:00-10:50</small></div>
+          <div class="event prep" style="top:230px;height:40px;"><b>Float staging</b><small>10:50-11:30</small></div>
+          <div class="event activity" style="top:270px;height:180px;"><b>Channel float</b><small>11:30-2:30</small></div>
+          <div class="event activity" style="top:450px;height:45px;"><b>Dry off + late lunch</b><small>2:30-3:15</small></div>
+          <div class="event travel" style="top:495px;height:60px;"><b>Drive + check-in</b><small>3:15-4:15</small></div>
+          <div class="event activity" style="top:720px;height:85px;"><b>Kasai dinner</b><small>7:00-8:25</small></div>
+          <div class="event travel" style="top:805px;height:20px;"><b>Transit to HQ49</b><small>8:25-8:45</small></div>
+          <div class="event activity" style="top:825px;height:75px;"><b>HQ49 karaoke</b><small>8:45 onward</small></div>
         </div>
 
         <div class="day-col">
-          <div class="event prep" style="top:30px;height:90px;"><b>Morning routine</b><small>8:30-10:00</small></div>
-          <div class="event prep" style="top:120px;height:20px;"><b>Checkout</b><small>10:00</small></div>
-          <div class="event travel" style="top:120px;height:20px;left:52%;right:7px;"><b>To launch</b><small>10:00-10:20</small></div>
-          <div class="event prep" style="top:140px;height:35px;"><b>Launch prep</b><small>10:20-10:55</small></div>
-          <div class="event activity" style="top:175px;height:80px;"><b>Birthday ride</b><small>10:55-12:15</small></div>
-          <div class="event prep" style="top:255px;height:30px;"><b>Retrieve + reload</b><small>12:15-12:45</small></div>
-          <div class="event travel" style="top:285px;height:150px;"><b>Drive to Hope</b><small>12:45-~3:15</small></div>
+          <div class="event prep" style="top:90px;height:90px;"><b>Morning routine</b><small>8:30-10:00</small></div>
+          <div class="event prep" style="top:180px;height:20px;"><b>Checkout</b><small>10:00</small></div>
+          <div class="event travel" style="top:180px;height:20px;left:52%;right:7px;"><b>To launch</b><small>10:00-10:20</small></div>
+          <div class="event prep" style="top:200px;height:35px;"><b>Launch prep</b><small>10:20-10:55</small></div>
+          <div class="event activity" style="top:235px;height:80px;"><b>Birthday ride</b><small>10:55-12:15</small></div>
+          <div class="event prep" style="top:315px;height:30px;"><b>Retrieve + reload</b><small>12:15-12:45</small></div>
+          <div class="event travel" style="top:345px;height:150px;"><b>Drive to Hope</b><small>12:45-~3:15</small></div>
         </div>
       </div>
     </div>
@@ -874,20 +867,18 @@
 </section>
 
 <section class="tab-panel" data-panel="bookings">
-  <div class="section-label"><span class="num">03</span><h2 class="glitch-mini">Booking Checklist // Deadlines</h2><div class="rule"></div></div>
+  <div class="section-label"><span class="num">03</span><h2 class="glitch-mini">Booking Status // Deadlines</h2><div class="rule"></div></div>
 
   <div class="panel-wrap">
     <div class="booking-static">
-      <div class="hd"><h3>Outstanding Bookings</h3><span class="status-pill high">Priority now</span></div>
+      <div class="hd"><h3>Action Items</h3><span class="status-pill high">Operational</span></div>
       <table class="book-table">
-        <thead><tr><th>Item</th><th>Target</th><th>Known Timing/Cost</th><th>Decision Needed</th></tr></thead>
+        <thead><tr><th>Item</th><th>Target</th><th>Known Timing/Cost</th><th>Required Action</th></tr></thead>
         <tbody>
-          <tr><td>Kelowna hotel (Sun Aug 9)</td><td>Book now</td><td>$180-250 CAD est</td><td>Pick exact property + trailer parking policy</td></tr>
-          <tr><td>Area 27 Kartplex</td><td>Book now</td><td>Arrive + Drive posted Tue-Sun 12 PM-8 PM</td><td>Lock Friday 12:00 PM slot</td></tr>
-          <tr><td>Private wine tour (Sat)</td><td>Book now</td><td>$710-735 CAD</td><td>Confirm operator + pickup details</td></tr>
-          <tr><td>Kasai Teppanyaki</td><td>By Jul 27</td><td>Sun 6:30 PM target</td><td>Reserve table for 4</td></tr>
           <tr><td>HQ49 private karaoke</td><td>By Jul 27</td><td>Sun 8:30 PM target</td><td>Reserve private room</td></tr>
           <tr><td>Penticton channel float</td><td>By Aug 1</td><td>Sun 11:30 AM target</td><td>Confirm shuttle/parking workflow</td></tr>
+          <tr><td>Kartplex driver readiness</td><td>Before Fri Aug 7</td><td>4 drivers required</td><td>All drivers must complete profile + e-waiver online before arrival; arrive 30 min early and buy $19 daily Membership/Pit Pass each</td></tr>
+          <tr><td>Wine tour balance payment</td><td>2 weeks before Sat Aug 8</td><td>$653.02 CAD remaining</td><td>Pay remaining balance before operator deadline</td></tr>
         </tbody>
       </table>
     </div>
@@ -897,6 +888,11 @@
       <table class="book-table">
         <tbody>
           <tr><td style="width:40%;">Coast Osoyoos Beach Hotel (2-bedroom suite, Thu-Sat)</td><td style="width:20%;">Confirmed</td><td style="width:20%;">$2,070.21 CAD total</td><td style="width:20%;">Check-in 4:00 PM Aug 6, checkout 11:00 AM Aug 9</td></tr>
+          <tr><td style="width:40%;">Sonora Dunes Golf Course (9 holes, 4 players)</td><td style="width:20%;">Confirmed</td><td style="width:20%;">$241.50 CAD total due at course</td><td style="width:20%;">Fri Aug 7 at 8:30 AM</td></tr>
+          <tr><td style="width:40%;">Kartplex (4 x 3 Public Kart Race Package)</td><td style="width:20%;">Confirmed</td><td style="width:20%;">$324.00 CAD package total</td><td style="width:20%;">Fri Aug 7 at 12:00 PM</td></tr>
+          <tr><td style="width:40%;">Sip Happens: Holy Sip Full Day Lunch Tour (4)</td><td style="width:20%;">Deposit received</td><td style="width:20%;">$816.27 CAD total ($163.25 paid / $653.02 due)</td><td style="width:20%;">Sat Aug 8, 10:30 AM-4:30 PM; pickup time texted night before</td></tr>
+          <tr><td style="width:40%;">Oasis Inn, Kelowna (1 night, Deluxe Family Room)</td><td style="width:20%;">Confirmed</td><td style="width:20%;">$239.08 CAD total</td><td style="width:20%;">Sun Aug 9 check-in 4:00 PM; Mon Aug 10 checkout 11:00 AM</td></tr>
+          <tr><td style="width:40%;">Kasai Teppanyaki (table for 4)</td><td style="width:20%;">Confirmed</td><td style="width:20%;">Sun dinner block</td><td style="width:20%;">Sun Aug 9 at 7:00 PM</td></tr>
         </tbody>
       </table>
     </div>
@@ -957,7 +953,7 @@
     </details>
     <details open>
       <summary>Area 27 hours dependency remains a booking risk</summary>
-      <p>If the Friday kart slot drifts later than 12:30 PM, District tasting options shrink quickly. Protect the noon session.</p>
+      <p>Kartplex booking is now locked for noon. Remaining risk is driver readiness: complete online profiles/e-waivers and arrive 30 minutes early.</p>
     </details>
     <details open>
       <summary>Sunday evening venue chain includes transit buffer</summary>
@@ -965,7 +961,7 @@
     </details>
     <details open>
       <summary>Open-hours verification gap for Kasai/HQ49</summary>
-      <p>Public scrape did not return stable hours in this environment. Confirm by phone before final lock.</p>
+      <p>Kasai is now booked for 7:00 PM on Sunday. HQ49 remains the open booking dependency.</p>
     </details>
     <details open>
       <summary>Monday launch gotcha: trailer spaces and queue flow are strict</summary>
@@ -988,7 +984,7 @@
         <thead><tr><th>Activity</th><th>Hours / Window</th><th>Constraint</th><th>Status</th></tr></thead>
         <tbody>
           <tr><td>Sonora Dunes Golf Course</td><td>Google listing: opens 6:30 AM, closes 6:00 PM</td><td>Book early tee to protect District timing</td><td><span class="status-chip ok">Viable</span></td></tr>
-          <tr><td>Kartplex Arrive + Drive</td><td>Tue-Sun 12:00 PM-8:00 PM, last karts 7:30 PM</td><td>Reservations required; lock Friday 12:00 PM slot</td><td><span class="status-chip ok">Viable if booked</span></td></tr>
+          <tr><td>Kartplex Arrive + Drive</td><td>Tue-Sun 12:00 PM-8:00 PM, last karts 7:30 PM</td><td>Booking confirmed for Fri 12:00 PM; all drivers must complete profile/e-waiver and buy $19 daily Membership/Pit Pass on arrival</td><td><span class="status-chip fixed">Booked</span></td></tr>
           <tr><td>District Wine Village</td><td>Mixed windows: many 11:00 AM-7:00 PM, others 12:00 PM-6:00 PM</td><td>Target 3:00-3:15 PM arrival for full tasting runway</td><td><span class="status-chip ok">Viable</span></td></tr>
           <tr><td>Coast Osoyoos Beach Hotel</td><td>Check-in 4:00 PM, checkout 11:00 AM</td><td>Hard anchor for day transitions</td><td><span class="status-chip fixed">Fixed</span></td></tr>
           <tr><td>Cook Road Boat Launch</td><td>Public launch operations</td><td>Queue and trailer flow can create delays</td><td><span class="status-chip buffer">Plan buffer</span></td></tr>
@@ -1079,7 +1075,7 @@
         <thead><tr><th>Vendor / Activity</th><th>Hours / Rule</th><th>Risk</th><th>Action</th></tr></thead>
         <tbody>
           <tr><td>Coyote Cruises / Penticton float</td><td>Seasonal and slot-dependent</td><td><span class="status-chip risk">Medium risk</span></td><td>Confirm shuttle and operating hours before departure day.</td></tr>
-          <tr><td>Kasai Teppanyaki (Kelowna)</td><td>Could not verify via scrape in this environment</td><td><span class="status-chip risk">Medium risk</span></td><td>Phone-confirm Sunday hours and reservation cut-off.</td></tr>
+          <tr><td>Kasai Teppanyaki (Kelowna)</td><td>Booked for Sun Aug 9 at 7:00 PM</td><td><span class="status-chip fixed">Low risk</span></td><td>Arrive 10 minutes early with reservation details.</td></tr>
           <tr><td>HQ49 Karaoke (Kelowna)</td><td>Could not verify via scrape in this environment</td><td><span class="status-chip risk">Medium risk</span></td><td>Direct-confirm Sunday opening and private room lead time.</td></tr>
         </tbody>
       </table>
@@ -1098,16 +1094,6 @@
       </table>
     </div>
   </div>
-</section>
-
-<section class="ghost-signal">
-  <details>
-    <summary>system trace // optional</summary>
-    <div class="ghost-signal-panel">
-      <img src="datawan_walking-away_alt.png" alt="Data-Wan walking away, subtle easter egg" loading="lazy">
-      <p>If you found this, the co-pilot has already checked the route. Tiny hidden signals only. No extra attention required.</p>
-    </div>
-  </details>
 </section>
 
 <script>
